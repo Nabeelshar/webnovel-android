@@ -88,8 +88,8 @@ This project demonstrates modern Android UI patterns: edge-to-edge layouts, anim
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Nabeelshar/webnovel.git
-   cd webnovel
+   git clone https://github.com/Nabeelshar/webnovel-android.git
+   cd webnovel-android
    ```
 
 2. **Open in Android Studio**
