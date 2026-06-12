@@ -1,0 +1,6 @@
+{
+  "name": "Webnovel",
+  "description": "High-fidelity frontend clone of the Webnovel mobile application with an immersive reader engine, premium paywall, paragraph-level comments drawer, and navigation bars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
